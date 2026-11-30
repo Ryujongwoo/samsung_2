@@ -7,7 +7,7 @@
 ④ 096_딥러닝_LSTM_장단기기억모델.ipynb
   LSTM1.png
   LSTM2.png
-v097_딥러닝_LSTM_장단기기억모델_주제분류.ipynb
+⑥ 097_딥러닝_LSTM_장단기기억모델_주제분류.ipynb
   LSTM_주제분류.txt
 ```
 
