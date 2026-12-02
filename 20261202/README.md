@@ -1,7 +1,7 @@
 26일차 수업 내용입니다.
 
 줌 초대 링크  
-https://us06web.zoom.us/j/82313286158?pwd=1HYKChvFeK8wUc7aG8tKLht0neSd7L.1
+https://us06web.zoom.us/j/85911333076?pwd=L1iW4IiGW03WPcMG0den9cdjzrl4g9.1
 
 # 아나콘다 이전 버전을 다운로드 할 수 있는 repo 사이트
 https://repo.continuum.io/archive/.winzip/
