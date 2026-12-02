@@ -3,6 +3,9 @@
 줌 초대 링크  
 https://us06web.zoom.us/j/82313286158?pwd=1HYKChvFeK8wUc7aG8tKLht0neSd7L.1
 
+# 아나콘다 이전 버전을 다운로드 할 수 있는 repo 사이트
+https://repo.continuum.io/archive/.winzip/
+
 # AI_RAG 가상환경 라이브러리 설치
 
 ## Conda 기반 하드웨어/시스템 라이브러리 설치
