@@ -1,4 +1,4 @@
-26일차 수업 내용입니다.
+26일차 수업 내용입니다. 
 
 줌 초대 링크  
 https://us06web.zoom.us/j/85911333076?pwd=L1iW4IiGW03WPcMG0den9cdjzrl4g9.1
