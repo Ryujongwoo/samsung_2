@@ -2,7 +2,21 @@
 
 # 2026년 12월 3일 - 27일차
 ```
-
+① 102_프롬프트_템플릿_유형.ipynb
+② 103_OpenAI_모델_유형.ipynb
+③ 104_OpenAI_모델_파라미터.ipynb
+④ 105_RAG(검색증강생성)_맛보기.ipynb
+  위키백과_정책과지침.png
+  rag-graphic.png
+⑥ 106_주요_RAG_컴포넌트.ipynb
+  Rivian_EN.txt
+  Tesla_EN.txt
+  리비안_KR.txt
+  테슬라_KR.txt
+  embeddings1.png
+  embeddings2.png
+  vectorStore1.png
+  vectorStore2.png
 ```
 
 # 2026년 12월 2일 - 26일차
