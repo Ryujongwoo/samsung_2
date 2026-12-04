@@ -2,7 +2,13 @@
 
 # 2026년 12월 4일 - 28일차
 ```
-
+① 106_주요_RAG_컴포넌트.ipynb
+② 107_LCEL_활용하기.ipynb
+  lcel1.png
+  lcel2.png
+  runnable.png
+  LLMs.png
+  pipeline.png
 ```
 
 # 2026년 12월 3일 - 27일차
