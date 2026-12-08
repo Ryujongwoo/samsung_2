@@ -2,7 +2,14 @@
 
 # 2026년 12월 8일 - 30일차
 ```
-
+① 108_데이터처리_임베딩기법.ipynb
+② 109_벡터저장소_벡터검색기.ipynb
+  ollama.png
+  ollama_1.png
+  ollama_2.png
+  ollama_3.png
+  ollama_4.png
+  ollama_5.png
 ```
 
 # 2026년 12월 7일 - 29일차
