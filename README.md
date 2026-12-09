@@ -2,7 +2,17 @@
 
 # 2026년 12월 9일 - 31일차
 ```
-
+① 109_벡터저장소_벡터검색기.ipynb
+  hybridSearch.png
+② 110_고급검색_랭스미스.ipynb
+  Advanced_Retrieval.png
+  langSmith1.png
+  langSmith2.png
+  langSmith3.png
+  langSmith4.png
+  langSmith5.png
+  langSmith6.png
+  query.png
 ```
 
 # 2026년 12월 8일 - 30일차
