@@ -2,7 +2,18 @@
 
 # 2026년 12월 10일 - 32일차
 ```
-
+① 110_고급검색_랭스미스.ipynb
+  rerank.png
+  crossEncoderReranker1.png
+  crossEncoderReranker2.png
+  DocumentCompressorPipeline.png
+② 111_도구호출.ipynb
+  toolCalling.png
+  tavily.png
+  tavily2.png
+  duckduckgo.png
+  restaurant_menu.txt
+  restaurant_wine.txt
 ```
 
 # 2026년 12월 9일 - 31일차
